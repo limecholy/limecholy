@@ -4,7 +4,7 @@
   <img src="https://64.media.tumblr.com/a6bae2a4a2aa6be2afb70d614ddd0f73/de9c6f52e25fa695-bf/s2048x3072/76bcba4cbf32d0b0c09ce7ea610fcf2c3a4a1168.pnj" height="200px">
 </p>
 <p align="center">
-<i>.˚❆ .˚ lime . ۫ ·</i>
+<i>.˚❆ .˚ lime , she/her . ۫ ·</i>
 </p>
 
 <p align="center">
