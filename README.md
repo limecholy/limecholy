@@ -8,7 +8,13 @@
 </p>
 
 <p align="center">
+  MLP artist
+</p>
+<p align="center">
 <b>Commissions status: open</b> <img src="https://64.media.tumblr.com/b5856491f9874fe12b82fc90bcde49d3/4efb7d9dcee96437-fc/s75x75_c1/90226918060ae2dfb2e0d2332fda2d5a5867e650.gifv">
+</p>
+<p align="center">
+<b>Payment via Paypal only!</b>
 </p>
 <p align="center">
   Interested? You can find examples and my ToS on my <a href="https://artistalley.org/@limecholy">Artist Alley</a> page!
